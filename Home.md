@@ -14,7 +14,7 @@ The list of possible and accepted key-value pairs are:
     - ```wallpaper_of_screen```: this setting accepts integer values >=0. If you have multiple screens with different backgrounds on each one, you can set this variable to tell Rocket which screen's wallpaper you wish to use. Beware that the original plasma configuration file could be a bit messy, so despite you have 2 screens, sometimes it's worth setting this value to ```3``` or ```4``` because plasma stored your settings that way. If ```use_system_wallpaper``` is ```false```, this setting has no effect. Default value is ```0```
 
 - **color**
-    - ```base```: this is your base colour's setting in rgba (red, green, blue, alpha). It is the colour the "main boxes" and highlighted items have. Default value is ```255,255,255,200```, which results in a white theme. For a black theme shown in the screenshots, use ```0,0,0,150```.
+    - ```base```: this is your base colour's setting in rgba (red, green, blue, alpha). It is the colour the "main boxes" and highlighted items have. Default value is ```255,255,255,200```, which results in a white theme. For a dark theme shown in the screenshots, use ```0,0,0,150```.
 
     - ```secondary```: this is the colour the active indicator uses. Default value is ```0,0,0,100```, for a dark theme use ```255,255,255,200```.
 
