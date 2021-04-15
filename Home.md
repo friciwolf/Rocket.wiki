@@ -19,7 +19,7 @@ The list of possible and accepted key-value pairs are:
     - ```secondary```: this is the colour the active indicator uses. Default value is ```0,0,0,100```, for a dark theme use ```255,255,255,200```.
 
  - **dimensions**
-    - ```columns```: the number of columns the grid has. Only integer number bigger than one are accepted. Default value is ```9```.
+    - ```columns```: the number of columns the grid has. Only integer numbers bigger than one are accepted. Default value is ```9```.
 
     - ```rows```: same as ```columns```. Default is ```4```.
 
