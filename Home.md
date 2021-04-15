@@ -23,6 +23,8 @@ The list of possible and accepted key-value pairs are:
 
     - ```rows```: same as ```columns```. Default is ```4```.
 
+    - ```vertical_orientation```: this one triggers vertical scrolling. Default value is ```false```.
+
  - **font**
     - ```font1```: the primary font size (in points) used for the icons and the search field. Default value is ```10```.
 
