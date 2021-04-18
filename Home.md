@@ -29,3 +29,7 @@ The list of possible and accepted key-value pairs are:
     - ```font1```: the primary font size (in points) used for the icons and the search field. Default value is ```10```.
 
     - ```font2```: the font size used for the error message displayed if no results have been found. Default value is ```20```.
+
+ - **settings**
+    - ```inverted_scrolling_x```: set to ```true``` this one inverts the scrolling direction horizontally, if you are using a touchpad. Default value is ```false```.
+    - ```inverted_scrolling_y```: set to ```true``` this one inverts the scrolling direction vertically, if you are using a touchpad. Default value is ```false```.
