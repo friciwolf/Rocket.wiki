@@ -9,6 +9,7 @@ The first configuration file ```rocketstyle``` however is a bit more interesting
 The list of possible and accepted key-value pairs are:
 
   - **background**
+    - ```background_blur_radius```: this setting defines how much you would like your background to be blurred. Default value is ```0``` (no blurring effect).
     - ```use_system_wallpaper```: this could be set ```true``` or ```false```. If set ```true``` Rocket will attempt to grab your screen's wallpaper from the KDE config file ```/.config/plasma-org.kde.plasma.desktop-appletsrc```; if multiple candidates are found, the first one will be used (with index 0). If ```false``` or no candidates are found, an the image ```~/.config/rocket/wallpaper.jpeg``` will be used. Default value is ```true```.
 
     - ```wallpaper_of_screen```: this setting accepts integer values >=0. If you have multiple screens with different backgrounds on each one, you can set this variable to tell Rocket which screen's wallpaper you wish to use. Beware that the original plasma configuration file could be a bit messy, so despite you have 2 screens, sometimes it's worth setting this value to ```3``` or ```4``` because plasma stored your settings that way. If ```use_system_wallpaper``` is ```false```, this setting has no effect. Default value is ```0```
@@ -32,4 +33,7 @@ The list of possible and accepted key-value pairs are:
 
  - **settings**
     - ```inverted_scrolling_x```: set to ```true``` this one inverts the scrolling direction horizontally, if you are using a touchpad. Default value is ```false```.
+
     - ```inverted_scrolling_y```: set to ```true``` this one inverts the scrolling direction vertically, if you are using a touchpad. Default value is ```false```.
+
+    - ```enable_boxes```: set to ```false``` this setting removes the boxes around the icons and applies a blur filter on the background using the base colour. Default value is ```true```.
