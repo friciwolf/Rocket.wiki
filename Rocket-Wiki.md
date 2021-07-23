@@ -39,3 +39,5 @@ The list of possible and accepted key-value pairs are:
     - ```inverted_scrolling_y```: set to ```true``` this one inverts the scrolling direction vertically, if you are using a touchpad. Default value is ```false```.
 
     - ```enable_boxes```: set to ```false``` this setting removes the boxes around the icons and applies a blur filter on the background using the base colour. Default value is ```true```.
+    
+    - ```tight_layout```: if ```true``` this setting moves the icons on the last page to the centre of the screen; if ```false```, the icons start lining up from the upper left of the screen, thereby creating some empty rows on the bottom of the screen (which I do not personally like, thus the default setting is ```true```).
